@@ -72,6 +72,10 @@ const Navbar1 = ({
       title: "Dashboard",
       url: "/dashboard",
     },
+    {
+      title: "Practice Parallel",
+      url: "/practice",
+    },
   ],
   auth = {
     login: { title: "Login", url: "/login" },
