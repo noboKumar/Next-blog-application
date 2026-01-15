@@ -1,6 +1,14 @@
 import Link from "next/link";
 
-const PracticeLayout = ({ children }: { children: React.ReactNode }) => {
+const PracticeLayout = ({
+  children,
+  marketingSlot,
+  salesSlot,
+}: {
+  children: React.ReactNode;
+  marketingSlot: React.ReactNode;
+  salesSlot: React.ReactNode;
+}) => {
   return (
     <div className="py-5 px-10 space-y-5">
       <div className="space-x-2">
@@ -29,6 +37,12 @@ const PracticeLayout = ({ children }: { children: React.ReactNode }) => {
           Sales
         </Link>
       </div>
+
+      <div className="flex space-x-2">
+        {marketingSlot}
+        {salesSlot}
+      </div>
+
       {children}
     </div>
   );
